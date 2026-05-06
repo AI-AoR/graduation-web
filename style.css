@@ -1,0 +1,45 @@
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+    padding: 20px;
+}
+.login-box, .form-box {
+    width: 350px;
+    margin: 50px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px #ccc;
+}
+.container {
+    width: 800px;
+    margin: 0 auto;
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+table, th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+.btn {
+    display: inline-block;
+    padding: 8px 15px;
+    background: #008cba;
+    color: white;
+    text-decoration: none;
+    margin-right: 10px;
+    border-radius: 4px;
+}
+.logout {
+    background: #f44336;
+}
+.msg {
+    color: red;
+}
